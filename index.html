@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <form action="" id="form" novalidate>
+            <fieldset>
+                <legend>Personal Information</legend>
+
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" placeholder="Введіть ім’я" required>
+                <small class="error" id="nameError"></small>
+
+                <label for="surname">Surname:</label>
+                <input type="text" id="surname" name="surname" placeholder="Введіть прізвище" required>
+                <small class="error" id="surnameError"></small>
+
+                <label for="email">Gmail:</label>
+                <input type="email" id="email" name="email" placeholder="Введіть активний обліковий запис" required>
+                <small class="error" id="emailError"></small>
+
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" placeholder="Введіть надійний пароль" required>
+                <small class="error" id="passwordError"></small>
+
+                <div style="margin-bottom:15px;">
+                    <input type="checkbox" id="showPassword"> <label for="showPassword">Показати пароль</label>
+                </div>
+            </fieldset>
+
+            <button type="submit" id="submitBtn" disabled>Submit</button>
+        </form>
+
+        <div class="success-message" id="success" style="display:none;">
+            <div class="success-checkmark">✔</div>
+            <p id="welcome-text"></p>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
